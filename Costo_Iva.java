@@ -9,6 +9,9 @@ public class Costo_Iva {
         double precio2 = entrada.nextDouble();
         System.out.print("Ingresa el tercer precio");
         double precio3 = entrada.nextDouble();
+        double subtotal = precio1 + precio2 + precio3;
+        double ivaCalculado = subtotal * IVA;
+        double total = subtotal + ivaCalculado;
     }
 
 }
