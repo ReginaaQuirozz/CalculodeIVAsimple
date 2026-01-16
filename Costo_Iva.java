@@ -12,6 +12,10 @@ public class Costo_Iva {
         double subtotal = precio1 + precio2 + precio3;
         double ivaCalculado = subtotal * IVA;
         double total = subtotal + ivaCalculado;
+    System.out.println("Subtotal: $"+ subtotal);
+    System.out.println("IVA: $"+ ivaCalculado);
+    System.out.println("Total a pagar: $"+ total);
+entrada.close();
     }
 
 }
